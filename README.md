@@ -19,10 +19,10 @@ Application **React (Vite)** d'exploration de films et de séries, branchée sur
 
 ## Démarrage
 
-L'application se trouve dans le sous-dossier `EXAM_REACT/` :
+L'application se trouve dans le sous-dossier `tmdb-movie-app/` :
 
 ```bash
-cd EXAM_REACT
+cd tmdb-movie-app
 npm install
 npm run dev
 ```
@@ -34,10 +34,10 @@ Vite démarre l'application sur l'URL locale affichée (par défaut http://local
 ## Structure
 
 ```
-EXAM_REACT-main/
+tmdb-movie-app-react/
 ├── README.md
 ├── CHANGELOG.md          # détail de la réalisation, étape par étape
-└── EXAM_REACT/           # application Vite
+└── tmdb-movie-app/           # application Vite
     ├── index.html
     ├── package.json
     └── src/
